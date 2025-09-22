@@ -11,6 +11,11 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		B786CE5966EA4636A963FE2A /* Okra-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 13DF727E86584A03A583605F /* Okra-Bold.ttf */; };
+		F16982B5067543B7B7A05D60 /* Okra-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 086DE2DB6E0948FAAC9FA1F8 /* Okra-ExtraBold.ttf */; };
+		CC8E107AEBA04142B577E725 /* Okra-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 08BDF7215C924B4888BB4F9B /* Okra-Medium.ttf */; };
+		29AD157542C54B978AE9D17E /* Okra-MediumLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7179C2C26FD942AEA8A95330 /* Okra-MediumLight.ttf */; };
+		EC6A87EBAA6247B6B94FCDCD /* Okra-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 969D685CF7C94B2B8D699937 /* Okra-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +29,11 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = FileShare/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = FileShare/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		13DF727E86584A03A583605F /* Okra-Bold.ttf */ = {isa = PBXFileReference; name = "Okra-Bold.ttf"; path = "../src/assets/fonts/Okra-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		086DE2DB6E0948FAAC9FA1F8 /* Okra-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Okra-ExtraBold.ttf"; path = "../src/assets/fonts/Okra-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		08BDF7215C924B4888BB4F9B /* Okra-Medium.ttf */ = {isa = PBXFileReference; name = "Okra-Medium.ttf"; path = "../src/assets/fonts/Okra-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7179C2C26FD942AEA8A95330 /* Okra-MediumLight.ttf */ = {isa = PBXFileReference; name = "Okra-MediumLight.ttf"; path = "../src/assets/fonts/Okra-MediumLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		969D685CF7C94B2B8D699937 /* Okra-Regular.ttf */ = {isa = PBXFileReference; name = "Okra-Regular.ttf"; path = "../src/assets/fonts/Okra-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +84,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				9EF27AE7397140E8BBA4F469 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +107,19 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		9EF27AE7397140E8BBA4F469 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				13DF727E86584A03A583605F /* Okra-Bold.ttf */,
+				086DE2DB6E0948FAAC9FA1F8 /* Okra-ExtraBold.ttf */,
+				08BDF7215C924B4888BB4F9B /* Okra-Medium.ttf */,
+				7179C2C26FD942AEA8A95330 /* Okra-MediumLight.ttf */,
+				969D685CF7C94B2B8D699937 /* Okra-Regular.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +183,11 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				B786CE5966EA4636A963FE2A /* Okra-Bold.ttf in Resources */,
+				F16982B5067543B7B7A05D60 /* Okra-ExtraBold.ttf in Resources */,
+				CC8E107AEBA04142B577E725 /* Okra-Medium.ttf in Resources */,
+				29AD157542C54B978AE9D17E /* Okra-MediumLight.ttf in Resources */,
+				EC6A87EBAA6247B6B94FCDCD /* Okra-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
