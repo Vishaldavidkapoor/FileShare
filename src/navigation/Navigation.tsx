@@ -6,6 +6,8 @@ import SplashScreen from '../screen/SplashScreen';
 import HomeScreen from '../screen/HomeScreen';
 import SendScreen from '../screen/SendScreen';
 import ConnectionScreen from '../screen/ConnectionScreen';
+import ReceiveScreen from '../screen/ReceiveScreen';
+import ReceivedFileScreen from '../screen/ReceivedFileScreen';
 
 // Example screens
 
@@ -14,6 +16,8 @@ export type RootStackParamList = {
     HomeScreen: undefined;
     SendScreen: undefined;
     ConnectionScreen: undefined;
+    ReceiveScreen: undefined;
+    ReceivedFileScreen: undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -25,6 +29,8 @@ const Navigation = () => (
             <Stack.Screen name="HomeScreen" component={HomeScreen} />
             <Stack.Screen name="ConnectionScreen" component={ConnectionScreen} />
             <Stack.Screen name="SendScreen" component={SendScreen} />
+            <Stack.Screen name="ReceiveScreen" component={ReceiveScreen} />
+            <Stack.Screen name="ReceivedFileScreen" component={ReceivedFileScreen} />
         </Stack.Navigator>
     </NavigationContainer>
 );
